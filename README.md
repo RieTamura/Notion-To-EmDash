@@ -70,6 +70,8 @@ Use one integration for both tools. Each tool tells its own edits from a person'
 | The EmDash plugin registry | In the plugin sandbox | **Workers Paid** (the sandbox needs it) | From the admin |
 | GitHub | In-process, with your site | **Workers Free is fine** | `npm install`, then **deploy** |
 
+The plugin needs **EmDash 1.5 or later**: it uses the 30 calls per run that the sandbox allows from 1.5 (1.4 and earlier allow 10).
+
 **From the registry**: in the admin, open **Registry**, search for **Notion To EmDash** and install it.
 
 **From GitHub**: install it and add it to `astro.config.mjs`. npm builds it on install; the drawing library of the Actions tool is not installed on your site.

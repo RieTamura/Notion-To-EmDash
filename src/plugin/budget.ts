@@ -1,7 +1,7 @@
 /**
  * Counts the calls one run makes. In the sandbox every call to the host
  * (settings, KV, storage, content, media) and every outside request counts
- * towards one limit per run (30 on Cloudflare, with no headroom: going over
+ * towards one limit per run (30 on Cloudflare since EmDash 1.5, with no headroom: going over
  * throws). The plugin stops a little below it and carries on next run.
  */
 export const RUN_BUDGET = 24;

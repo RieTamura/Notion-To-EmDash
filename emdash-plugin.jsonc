@@ -12,6 +12,8 @@
 	"keywords": ["notion", "import", "posts", "sync", "cms"],
 	"repo": "https://github.com/RieTamura/Notion-To-EmDash",
 	"release": {
+		// The run budget (src/plugin/budget.ts) needs the 30 sandbox calls per run that EmDash 1.5 gives; 1.4 and earlier allow 10.
+		"requires": { "env:emdash": ">=1.5.0" },
 		"artifacts": {
 			"icon": { "file": "./images/icon.png" },
 			"banner": { "file": "./images/banner.png" }
